@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login Now</title>
+</head>
+<body>
+
+	<h4>Login Now</h4>
+	<p><span th:text = "${error}" style="color:red"></span></p>
+	<form action="/login" method="post">
+	
+		<label for="name">Name:</label>
+		<input type="text" name="name" id="name" required>
+		
+		<br> <br>
+
+		<label for="email">Email:</label>
+		<input type="text" name="email" id="email" required>
+		
+		<br> <br>
+		
+		<label for="password">Password:</label>
+		<input type="text" name="password" id="password" required>
+		
+		<br> <br>
+		
+		<button type = "submit">Submit</button>
+	
+	</form>
+	
+	<p>New User ? <a href="http://localhost:5050/index">Sign Up</a></p>	
+
+</body>
+</html>

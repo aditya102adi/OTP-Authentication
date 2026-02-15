@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Verify OTP</title>
+</head>
+<body>
+
+	<h4>Verify OTP</h4>
+	<p><span th:text = "${error}" style="color:red"></span></p>
+	<FORM action="verifyOTP" method = "post">
+		
+		<label>Enter Email Again:</label>	
+		<br>
+		<input type="text" name="email">
+		
+		<br><br>
+		
+		<label>Enter OTP:</label>	
+		<br>
+		<input type="number" name="otp">
+		
+		<button type="submit">Submit</button>
+		
+	</FORM>
+	
+</body>
+</html>
